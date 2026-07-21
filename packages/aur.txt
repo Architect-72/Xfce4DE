@@ -1,0 +1,6 @@
+localsend-debug
+pix
+pix-debug
+sddm-theme-sugar-candy-git
+yay
+yay-debug

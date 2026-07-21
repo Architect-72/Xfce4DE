@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/7ayce" added="2026-06-13T18:32:36.239515Z" modified="2026-06-13T18:32:36.239522Z" visited="2026-06-13T18:32:36.239516Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="Pix" exec="&apos;pix %u&apos;" modified="2026-06-13T18:32:36.239519Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///usr/share/plymouth/themes/spinner" added="2026-06-13T18:32:36.239526Z" modified="2026-06-13T18:32:36.239532Z" visited="2026-06-13T18:32:36.239526Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="Pix" exec="&apos;pix %u&apos;" modified="2026-06-13T18:32:36.239528Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/7ayce/Pictures" added="2026-06-13T18:32:36.239535Z" modified="2026-06-13T18:32:36.239540Z" visited="2026-06-13T18:32:36.239535Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="Pix" exec="&apos;pix %u&apos;" modified="2026-06-13T18:32:36.239537Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/7ayce/Downloads" added="2026-06-13T18:32:36.239543Z" modified="2026-06-13T18:32:36.239548Z" visited="2026-06-13T18:32:36.239544Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="Pix" exec="&apos;pix %u&apos;" modified="2026-06-13T18:32:36.239546Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>
